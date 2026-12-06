@@ -1,0 +1,3 @@
+{ "name": "@watch-pulse/system-mcp", "version": "0.1.0", "private": true, "type": "module",
+  "scripts": { "start": "tsx --env-file-if-exists=../../.env src/server.ts" },
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.2", "express": "^5.1.0", "zod": "^3.25.0", "@watch-pulse/contracts": "0.1.0" } }
